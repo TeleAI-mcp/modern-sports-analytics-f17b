@@ -1,2 +1,3 @@
-# modern-sports-analytics-f17b
-A repository to test GitHub automation for issue management
+# Modern Sports Analytics F17B
+
+A repository to test GitHub automation for issue management.
